@@ -121,6 +121,7 @@ body::before {
     max-width: 45%;
     margin: 0 auto;
     transition: transform 0.3s ease, opacity 0.3s ease, max-width 0.2s ease;
+    z-index: 100;
 }
 
 .window.minimized {
@@ -415,8 +416,9 @@ h3 {
 }
 
 .header-gradient {
-    background: linear-gradient(90deg, #000080, #1084d7);
-    color: white;
+    background: linear-gradient(90deg, #00ff00, #00ff88, #00ffff, #00ff88, #00ff00);
+    color: #000;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
     padding: 8px;
     text-align: center;
     margin-bottom: 12px;
@@ -450,12 +452,13 @@ h3 {
     padding: 4px;
     overflow: hidden;
     margin-bottom: 12px;
+    margin-top: 20px;
 }
 
 .marquee {
     display: inline-block;
     padding-left: 100%;
-    animation: scroll-left 15s linear infinite;
+    animation: scroll-left 29s linear infinite;
     white-space: nowrap;
     font-weight: bold;
 }
@@ -1019,3 +1022,48 @@ li a:visited {
         transform: translateY(-110%);
     }
 }
+
+/* Scattered Album Artwork Background */
+.scattered-photos {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.photo {
+    position: absolute;
+    width: 120px;
+    height: 140px;
+    object-fit: cover;
+    opacity: 0.7;
+    background: white;
+    padding: 8px 8px 25px 8px;
+    box-shadow: -2px 4px 12px rgba(0, 0, 0, 0.4);
+    border: 1px solid #e0e0e0;
+}
+
+/* First set */
+.photo-1 { top: 5%; left: 5%; transform: rotate(-8deg); }
+.photo-2 { top: 15%; left: 25%; transform: rotate(12deg); }
+.photo-3 { top: 8%; right: 10%; transform: rotate(-15deg); }
+.photo-4 { top: 35%; left: 8%; transform: rotate(5deg); }
+.photo-5 { top: 40%; left: 40%; transform: rotate(-12deg); }
+.photo-6 { top: 20%; right: 15%; transform: rotate(18deg); }
+.photo-7 { bottom: 20%; left: 15%; transform: rotate(-5deg); }
+.photo-8 { bottom: 15%; right: 10%; transform: rotate(10deg); }
+.photo-9 { bottom: 25%; left: 35%; transform: rotate(-18deg); }
+
+/* Second set - randomly dispersed */
+.photo-10 { top: 12%; right: 5%; transform: rotate(-10deg); }
+.photo-11 { top: 28%; left: 50%; transform: rotate(15deg); opacity: 0.65; }
+.photo-12 { top: 45%; right: 8%; transform: rotate(-7deg); }
+.photo-13 { top: 22%; right: 35%; transform: rotate(8deg); opacity: 0.7; }
+.photo-14 { top: 50%; left: 20%; transform: rotate(-14deg); opacity: 0.65; }
+.photo-15 { bottom: 30%; right: 25%; transform: rotate(12deg); }
+.photo-16 { bottom: 10%; left: 60%; transform: rotate(-11deg); opacity: 0.7; }
+.photo-17 { bottom: 35%; left: 2%; transform: rotate(16deg); opacity: 0.65; }
+.photo-18 { top: 50%; right: 30%; transform: rotate(-9deg); }
