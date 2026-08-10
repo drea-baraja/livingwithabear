@@ -416,13 +416,28 @@ h3 {
 }
 
 .header-gradient {
-    background: linear-gradient(90deg, #00ff00, #00ff88, #00ffff, #00ff88, #00ff00);
+    background: linear-gradient(90deg, #f4ff3b, #ff3b9d 48%, #1683f7);
     color: #000;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
     padding: 8px;
     text-align: center;
     margin-bottom: 12px;
-    border: 2px solid #000080;
+    border: 2px solid #111;
+}
+
+.band-members-art {
+    background: #111;
+    border: 3px solid #f4ff3b;
+    box-shadow: 0 0 0 2px #ff3b9d, 0 0 16px rgba(244, 255, 59, 0.8);
+    margin: 0 0 12px;
+    padding: 4px;
+}
+
+.band-members-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
 }
 
 /* Welcome Box */
@@ -965,6 +980,10 @@ li a:visited {
 
 /* Responsive */
 @media (max-width: 768px) {
+    .band-members-art {
+        padding: 3px;
+    }
+
     body {
         padding-top: max(env(safe-area-inset-top, 0px), var(--mobile-safe-top, 0px));
     }
