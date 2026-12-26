@@ -989,12 +989,17 @@ li a:visited {
 }
 
 /* Microsoft Forms */
+.microsoft-form-pointer-area {
+    position: relative;
+    width: min(520px, 100%);
+    margin: 6px auto 20px;
+    padding: 18px 24px;
+}
+
 .microsoft-form-frame {
     width: 100%;
-    max-width: 640px;
-    height: 720px;
-    max-height: calc(100vh - 140px);
-    min-height: 480px;
+    max-width: 480px;
+    height: 480px;
     margin: 0 auto;
     overflow: hidden;
 }
@@ -1006,11 +1011,57 @@ li a:visited {
     border: 0;
 }
 
+.form-arrow {
+    position: absolute;
+    z-index: 2;
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: bold;
+    line-height: 1;
+    text-shadow: 1px 1px 0 #000;
+    pointer-events: none;
+}
+
+.form-arrow-left {
+    left: -4px;
+    top: 44%;
+    color: #00ff66;
+    transform: rotate(180deg);
+}
+
+.form-arrow-right {
+    right: -4px;
+    top: 44%;
+    color: #ffef00;
+}
+
+.form-arrow-top {
+    left: 18%;
+    top: -10px;
+    color: #ff3b9d;
+}
+
+.form-arrow-bottom {
+    right: 18%;
+    bottom: -10px;
+    color: #1683f7;
+}
+
+.contact-info h3 {
+    font-size: 16px;
+}
+
 @media (max-width: 768px) {
+    .microsoft-form-pointer-area {
+        padding: 14px 18px;
+    }
+
     .microsoft-form-frame {
-        height: calc(100svh - 160px);
-        max-height: 720px;
-        min-height: 520px;
+        height: 420px;
+    }
+
+    .form-arrow {
+        font-size: 28px;
     }
 }
 
