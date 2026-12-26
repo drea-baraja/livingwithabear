@@ -991,14 +991,14 @@ li a:visited {
 /* Microsoft Forms */
 .microsoft-form-pointer-area {
     position: relative;
-    width: min(520px, 100%);
+    width: min(700px, 100%);
     margin: 6px auto 20px;
     padding: 18px 24px;
 }
 
 .microsoft-form-frame {
     width: 100%;
-    max-width: 480px;
+    max-width: 640px;
     height: 480px;
     margin: 0 auto;
     overflow: hidden;
@@ -1026,7 +1026,6 @@ li a:visited {
     left: -4px;
     top: 44%;
     color: #00ff66;
-    transform: rotate(180deg);
 }
 
 .form-arrow-right {
@@ -1053,6 +1052,7 @@ li a:visited {
 
 @media (max-width: 768px) {
     .microsoft-form-pointer-area {
+        width: 100%;
         padding: 14px 18px;
     }
 
