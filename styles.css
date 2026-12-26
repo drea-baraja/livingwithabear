@@ -992,8 +992,9 @@ li a:visited {
 .microsoft-form-frame {
     width: 100%;
     max-width: 640px;
-    height: min(480px, calc(100vh - 180px));
-    min-height: 360px;
+    height: 720px;
+    max-height: calc(100vh - 140px);
+    min-height: 480px;
     margin: 0 auto;
     overflow: hidden;
 }
@@ -1007,8 +1008,9 @@ li a:visited {
 
 @media (max-width: 768px) {
     .microsoft-form-frame {
-        height: min(520px, calc(100svh - 220px));
-        min-height: 420px;
+        height: calc(100svh - 160px);
+        max-height: 720px;
+        min-height: 520px;
     }
 }
 
