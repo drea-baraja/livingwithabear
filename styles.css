@@ -1094,6 +1094,11 @@ li a:visited {
     .player-dock-window.minimized {
         transform: translateY(-110%);
     }
+
+    .about-highlights,
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* Scattered Album Artwork Background */
@@ -1179,8 +1184,39 @@ li a:visited {
     line-height: 1.35;
 }
 
-@media (max-width: 768px) {
-    .about-highlights {
-        grid-template-columns: 1fr;
-    }
+/* Photo Gallery */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.gallery-photo {
+    display: block;
+    min-height: 150px;
+    max-height: 220px;
+    padding: 6px;
+    background: #c0c0c0;
+    border: 2px solid;
+    border-color: #dfdfdf #808080 #808080 #dfdfdf;
+    overflow: hidden;
+}
+
+.gallery-photo:hover {
+    background: #e8e8e8;
+    border-color: #ffef00 #ff3b9d #ff3b9d #ffef00;
+}
+
+.gallery-photo:active {
+    border-color: #808080 #dfdfdf #dfdfdf #808080;
+}
+
+.gallery-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 136px;
+    max-height: 206px;
+    object-fit: cover;
+    background: #111;
 }

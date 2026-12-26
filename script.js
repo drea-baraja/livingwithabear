@@ -785,6 +785,8 @@ document.addEventListener('DOMContentLoaded', () => {
         window.visualViewport.addEventListener('resize', applyMobileSafeTopOffset);
         window.visualViewport.addEventListener('scroll', applyMobileSafeTopOffset);
     }
+
+    shuffleMediaGallery();
 });
 
 // Update time on taskbar
@@ -797,3 +799,18 @@ function updateTime() {
 
 setInterval(updateTime, 1000);
 updateTime();
+
+function shuffleMediaGallery() {
+    const gallery = document.querySelector('.photo-gallery');
+    if (!gallery) {
+        return;
+    }
+
+    const photos = Array.from(gallery.children);
+    for (let index = photos.length - 1; index > 0; index--) {
+        const randomIndex = Math.floor(Math.random() * (index + 1));
+        [photos[index], photos[randomIndex]] = [photos[randomIndex], photos[index]];
+    }
+
+    photos.forEach(photo => gallery.appendChild(photo));
+}
