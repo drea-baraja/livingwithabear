@@ -759,6 +759,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const playerDockTitleBar = document.getElementById('playerDockTitleBar');
     const playerDockResizeBL = document.getElementById('playerDockResizeBL');
     const playerDockResize = document.getElementById('playerDockResize');
+    const photoWindow = document.getElementById('photoWindow');
+    const photoWindowTitleBar = document.getElementById('photoWindowTitleBar');
+    const photoWindowResizeBL = document.getElementById('photoWindowResizeBL');
+    const photoWindowResize = document.getElementById('photoWindowResize');
 
     if (lyricsWindow && lyricsWindowTitleBar) {
         makeWindowDraggable(lyricsWindow, lyricsWindowTitleBar);
@@ -778,6 +782,15 @@ document.addEventListener('DOMContentLoaded', () => {
     if (playerDockWindow && playerDockResize) {
         makeWindowResizable(playerDockWindow, playerDockResize, 'br');
     }
+    if (photoWindow && photoWindowTitleBar) {
+        makeWindowDraggable(photoWindow, photoWindowTitleBar);
+    }
+    if (photoWindow && photoWindowResizeBL) {
+        makeWindowResizable(photoWindow, photoWindowResizeBL, 'bl');
+    }
+    if (photoWindow && photoWindowResize) {
+        makeWindowResizable(photoWindow, photoWindowResize, 'br');
+    }
 
     window.addEventListener('resize', applyMobileSafeTopOffset);
     window.addEventListener('orientationchange', applyMobileSafeTopOffset);
@@ -787,6 +800,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     shuffleMediaGallery();
+    setupMediaGallery();
 });
 
 // Update time on taskbar
@@ -813,4 +827,69 @@ function shuffleMediaGallery() {
     }
 
     photos.forEach(photo => gallery.appendChild(photo));
+}
+
+function openPhotoWindow(source, title) {
+    const photoWindow = document.getElementById('photoWindow');
+    const photoWindowTitle = document.getElementById('photoWindowTitle');
+    const photoWindowImage = document.getElementById('photoWindowImage');
+
+    if (!photoWindow || !photoWindowTitle || !photoWindowImage) {
+        return;
+    }
+
+    photoWindowTitle.textContent = title || 'LWAB Photo';
+    photoWindowImage.src = source;
+    photoWindow.style.display = 'flex';
+    photoWindow.classList.remove('closed', 'minimized');
+    photoWindow.setAttribute('aria-hidden', 'false');
+    playSound('click');
+}
+
+function minimizePhotoWindow() {
+    const photoWindow = document.getElementById('photoWindow');
+    if (!photoWindow) return;
+    photoWindow.classList.remove('closed', 'maximized');
+    photoWindow.classList.add('minimized');
+    photoWindow.style.display = 'none';
+    playSound('click');
+}
+
+function maximizePhotoWindow() {
+    const photoWindow = document.getElementById('photoWindow');
+    if (!photoWindow) return;
+    photoWindow.classList.toggle('maximized');
+    playSound('click');
+}
+
+function closePhotoWindow() {
+    const photoWindow = document.getElementById('photoWindow');
+    if (!photoWindow) return;
+    photoWindow.classList.remove('minimized', 'maximized');
+    photoWindow.style.display = 'none';
+    photoWindow.setAttribute('aria-hidden', 'true');
+    playSound('click');
+}
+
+function setupMediaGallery() {
+    document.querySelectorAll('.gallery-photo').forEach(button => {
+        button.addEventListener('click', () => {
+            openPhotoWindow(button.dataset.full, button.dataset.title);
+        });
+    });
+
+    const photoWindow = document.getElementById('photoWindow');
+    const photoWindowTitleBar = document.getElementById('photoWindowTitleBar');
+    const photoWindowResizeBL = document.getElementById('photoWindowResizeBL');
+    const photoWindowResize = document.getElementById('photoWindowResize');
+
+    if (photoWindow && photoWindowTitleBar) {
+        makeWindowDraggable(photoWindow, photoWindowTitleBar);
+    }
+    if (photoWindow && photoWindowResizeBL) {
+        makeWindowResizable(photoWindow, photoWindowResizeBL, 'bl');
+    }
+    if (photoWindow && photoWindowResize) {
+        makeWindowResizable(photoWindow, photoWindowResize, 'br');
+    }
 }
