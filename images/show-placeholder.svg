@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540">
+  <rect width="720" height="540" fill="#ff69b4"/>
+  <g opacity="0.18" fill="#ff1493">
+    <circle cx="80" cy="80" r="55"/><circle cx="620" cy="90" r="75"/><circle cx="130" cy="470" r="82"/><circle cx="610" cy="430" r="60"/><circle cx="380" cy="270" r="95"/>
+  </g>
+  <rect x="28" y="28" width="664" height="484" fill="#dfdfdf" stroke="#000" stroke-width="8"/>
+  <rect x="28" y="28" width="664" height="52" fill="#000080"/>
+  <rect x="620" y="40" width="28" height="28" fill="#c0c0c0" stroke="#fff" stroke-width="3"/>
+  <text x="360" y="220" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="72" fill="#000080">MORE INFO</text>
+  <text x="360" y="300" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="72" fill="#ff1493">COMING SOON</text>
+  <text x="360" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#000">Living with a Bear</text>
+  <text x="360" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#404040">Show date &amp; flyer to be announced</text>
+</svg>

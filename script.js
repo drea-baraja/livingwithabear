@@ -803,6 +803,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     shuffleMediaGallery();
     setupMediaGallery();
+    setupShowFlyers();
 });
 
 // Update time on taskbar
@@ -895,4 +896,12 @@ function setupMediaGallery() {
     if (photoWindow && photoWindowResize) {
         makeWindowResizable(photoWindow, photoWindowResize, 'br');
     }
+}
+
+function setupShowFlyers() {
+    document.querySelectorAll('.show-flyer-button').forEach(button => {
+        button.addEventListener('click', () => {
+            openPhotoWindow(button.dataset.full, button.dataset.title);
+        });
+    });
 }
