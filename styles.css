@@ -1237,7 +1237,7 @@ li a:visited {
 .live-video-list {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 24px;
     width: 100%;
     max-width: 560px;
     margin: 0 auto;
