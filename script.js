@@ -463,6 +463,7 @@ function openLyricsWindow(trackIndex) {
     lyricsWindow.classList.remove('closed', 'minimized');
     lyricsWindow.classList.add('open');
     lyricsWindow.setAttribute('aria-hidden', 'false');
+    lyricsWindow.style.zIndex = '300'; // Bring lyrics window to the front
     playSound('click');
 }
 
@@ -491,6 +492,7 @@ function minimizeLyricsWindow() {
     }
     lyricsWindow.classList.remove('closed');
     lyricsWindow.classList.add('minimized');
+    lyricsWindow.style.display = 'none'; // Hide window when minimized
     playSound('click');
 }
 
