@@ -897,6 +897,23 @@ h3 {
     margin-bottom: 4px;
 }
 
+.show-details {
+    margin: 6px 0;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.show-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.show-links a {
+    text-decoration: none;
+}
+
 /* Contact Form */
 .contact-box {
     background: white;
