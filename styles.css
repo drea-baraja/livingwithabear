@@ -1234,25 +1234,49 @@ li a:visited {
     border: 1px solid #000080;
 }
 
-.live-video-links {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+.live-video-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
 }
 
-.live-video-links a {
-    display: block;
-    padding: 10px;
+.live-video-card {
+    width: 100%;
+    padding: 8px;
     background: #c0c0c0;
-    color: #000080;
     border: 2px solid;
     border-color: #dfdfdf #808080 #808080 #dfdfdf;
-    text-decoration: none;
-    font-weight: bold;
 }
 
-.live-video-links a:hover {
-    background: #e8e8e8;
+.live-video-card h3 {
+    margin-bottom: 6px;
+}
+
+.live-video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #111;
+}
+
+.live-video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-credit {
+    margin-top: 6px;
+    font-size: 11px;
+}
+
+.video-credit a {
+    font-weight: bold;
 }
 
 .photo-window {
