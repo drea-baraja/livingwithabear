@@ -843,6 +843,7 @@ function openPhotoWindow(source, title) {
     photoWindow.style.display = 'flex';
     photoWindow.classList.remove('closed', 'minimized');
     photoWindow.setAttribute('aria-hidden', 'false');
+    photoWindow.style.zIndex = '1000'; // Ensure photo window is above all other windows
     playSound('click');
 }
 

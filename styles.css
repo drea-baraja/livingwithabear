@@ -1260,7 +1260,7 @@ li a:visited {
     max-width: none;
     margin: 0;
     transform: translateX(-50%);
-    z-index: 90;
+    z-index: 1000;
 }
 
 .photo-window.maximized {
