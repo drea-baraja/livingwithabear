@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Living with a Bear - Official Band Site</title>
     <link rel="stylesheet" href="styles.css?v=contact-inline-form-6">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Kalam:wght@400;700&family=Patrick+Hand&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container">
@@ -132,7 +135,19 @@
                         <h1>About Living with a Bear</h1>
                         <div class="text-box">
                             <div class="diary-story">
-                                <h3 class="diary-heading">Dear Diary...</h3>
+                                <div class="diary-toolbar">
+                                    <h3 class="diary-heading">Dear Diary...</h3>
+                                    <label for="diaryFontSelect">Font:</label>
+                                    <select id="diaryFontSelect" class="diary-font-select">
+                                        <option value="Caveat">Caveat</option>
+                                        <option value="Kalam">Kalam</option>
+                                        <option value="Patrick Hand">Patrick Hand</option>
+                                        <option value="Comic Neue">Comic Neue</option>
+                                        <option value="Segoe Print">Segoe Print</option>
+                                        <option value="Comic Sans MS">Comic Sans MS</option>
+                                    </select>
+                                    <label class="diary-bold-option"><input type="checkbox" id="diaryBoldToggle"> Bold</label>
+                                </div>
                                 <p>Living with a Bear is a Seattle pop-punk band founded in 2020, that grew out of some friends playing covers. The band started during the COVID-19 pandemic, and brought on Annie and Drea as singers to add a little something special. We started practicing in masks and playing outdoor shows before growing into the act as we are now.</p>
                                 <p>Our name comes from an original song written by some of the band's earliest members. That song became the first one that felt truly like <em>us</em> :)</p>
                                 <p>LWAB is Jon, Drea, Gavin, Annie, Jesse, and Randy. Thanks for listening to us and letting us do stuff we really love &lt;3</p>
