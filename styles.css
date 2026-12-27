@@ -120,8 +120,8 @@ body::before {
     display: flex;
     flex-direction: column;
     height: calc(100% - 48px);
-    width: 45%;
-    max-width: 45%;
+    width: 58%;
+    max-width: 58%;
     margin: 0 auto;
     transition: transform 0.3s ease, opacity 0.3s ease, max-width 0.2s ease;
     z-index: 100;
@@ -1199,6 +1199,37 @@ li a:visited {
 .photo-16 { bottom: 10%; left: 60%; transform: rotate(-11deg); opacity: 0.7; }
 .photo-17 { bottom: 35%; left: 2%; transform: rotate(16deg); opacity: 0.65; }
 .photo-18 { top: 50%; right: 30%; transform: rotate(-9deg); }
+
+/* Extra overlapping desktop polaroids */
+.photo-19 { top: 3%; left: 18%; transform: rotate(9deg); opacity: 0.72; }
+.photo-20 { top: 7%; right: 28%; transform: rotate(-11deg); opacity: 0.68; }
+.photo-21 { top: 30%; left: 3%; transform: rotate(-16deg); opacity: 0.72; }
+.photo-22 { top: 62%; left: 9%; transform: rotate(13deg); opacity: 0.68; }
+.photo-23 { top: 72%; left: 29%; transform: rotate(-8deg); opacity: 0.72; }
+.photo-24 { bottom: 4%; left: 43%; transform: rotate(15deg); opacity: 0.68; }
+.photo-25 { bottom: 7%; right: 37%; transform: rotate(-13deg); opacity: 0.72; }
+.photo-26 { bottom: 18%; right: 5%; transform: rotate(9deg); opacity: 0.68; }
+.photo-27 { top: 34%; right: 2%; transform: rotate(-18deg); opacity: 0.72; }
+.photo-28 { top: 18%; left: 9%; transform: rotate(17deg); opacity: 0.58; }
+.photo-29 { bottom: 38%; right: 21%; transform: rotate(7deg); opacity: 0.58; }
+.photo-30 { bottom: 36%; left: 22%; transform: rotate(-6deg); opacity: 0.58; }
+
+@media (max-width: 768px) {
+    .photo-19,
+    .photo-20,
+    .photo-21,
+    .photo-22,
+    .photo-23,
+    .photo-24,
+    .photo-25,
+    .photo-26,
+    .photo-27,
+    .photo-28,
+    .photo-29,
+    .photo-30 {
+        display: none;
+    }
+}
 
 .about-highlights {
     display: grid;
