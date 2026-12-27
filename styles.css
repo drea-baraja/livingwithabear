@@ -1406,3 +1406,33 @@ li a:visited {
         height: calc(100svh - 62px);
     }
 }
+
+/* Dear Diary Story Panel */
+.diary-story {
+    position: relative;
+    margin: 2px 0 14px;
+    padding: 14px 14px 10px 42px;
+    border: 2px solid #dfdfdf;
+    background:
+        linear-gradient(90deg, transparent 0, transparent 31px, rgba(255, 70, 70, 0.42) 32px, transparent 34px),
+        repeating-linear-gradient(180deg, #fff 0, #fff 23px, rgba(100, 150, 220, 0.48) 24px, #fff 25px);
+    box-shadow: 3px 3px 0 #808080;
+    color: #183153;
+    font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+    font-size: 12px;
+    line-height: 25px;
+}
+
+.diary-story .diary-heading {
+    margin: 0 0 8px;
+    color: #000080;
+    font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+    font-size: 22px;
+    line-height: 1.2;
+    transform: rotate(-1deg);
+}
+
+.diary-story p {
+    margin: 0 0 10px;
+    line-height: 25px;
+}
