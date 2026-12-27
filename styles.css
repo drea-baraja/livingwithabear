@@ -1424,15 +1424,12 @@ li a:visited {
 }
 
 .diary-story .diary-heading {
-    margin: 0;
-    color: #000080;
-    font-size: 22px;
-    line-height: 1.2;
-    transform: rotate(-1deg);
+    font-family: var(--diary-font);
+    font-weight: var(--diary-weight);
 }
 
 .diary-story p {
-    font-size: 14px;
+    font-weight: 700;
 }
 
 .diary-toolbar {
@@ -1465,4 +1462,11 @@ li a:visited {
     display: inline-flex;
     align-items: center;
     gap: 3px;
+}
+
+.diary-story {
+    --diary-font: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+    --diary-weight: 700;
+    font-family: var(--diary-font);
+    font-weight: var(--diary-weight);
 }
