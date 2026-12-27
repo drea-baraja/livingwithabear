@@ -804,7 +804,6 @@ document.addEventListener('DOMContentLoaded', () => {
     shuffleMediaGallery();
     setupMediaGallery();
     setupShowFlyers();
-    setupDiaryPreview();
 });
 
 // Update time on taskbar
@@ -905,40 +904,4 @@ function setupShowFlyers() {
             openPhotoWindow(button.dataset.full, button.dataset.title);
         });
     });
-}
-
-function setupDiaryPreview() {
-    const diary = document.querySelector('.diary-story');
-    const fontSelect = document.getElementById('diaryFontSelect');
-    const boldToggle = document.getElementById('diaryBoldToggle');
-    if (!diary || !fontSelect || !boldToggle) {
-        return;
-    }
-
-    const savedFont = localStorage.getItem('lwabDiaryFont');
-    const savedBold = localStorage.getItem('lwabDiaryBold') === 'true';
-
-    if (savedFont && Array.from(fontSelect.options).some(option => option.value === savedFont)) {
-        fontSelect.value = savedFont;
-    }
-    boldToggle.checked = savedBold;
-
-    function applyDiaryStyle() {
-        const fontMap = {
-            'Caveat': '"Caveat", cursive',
-            'Kalam': '"Kalam", cursive',
-            'Patrick Hand': '"Patrick Hand", cursive',
-            'Comic Neue': '"Comic Neue", cursive',
-            'Segoe Print': '"Segoe Print", "Bradley Hand", cursive',
-            'Comic Sans MS': '"Comic Sans MS", cursive'
-        };
-        diary.style.setProperty('--diary-font', fontMap[fontSelect.value]);
-        diary.style.setProperty('--diary-weight', boldToggle.checked ? '700' : '400');
-        localStorage.setItem('lwabDiaryFont', fontSelect.value);
-        localStorage.setItem('lwabDiaryBold', String(boldToggle.checked));
-    }
-
-    fontSelect.addEventListener('change', applyDiaryStyle);
-    boldToggle.addEventListener('change', applyDiaryStyle);
-    applyDiaryStyle();
 }
